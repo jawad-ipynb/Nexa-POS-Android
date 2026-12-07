@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Nexa.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/spacing_small"
+        android:text="@string/sale_checkout_eyebrow"
+        android:textColor="@color/success"
+        android:letterSpacing="0.08"
+        android:textSize="@dimen/hero_small_size" />
+    <TextView
+        style="@style/Text.Nexa.Section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/detail_transaction" />
+    <TextView
+        android:id="@+id/txtCartCount"
+        style="@style/Text.Nexa.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ui_4_dp"
+        android:text="@string/cart_empty" />
+    <TextView
+        style="@style/Text.Nexa.Label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/ui_8_dp"
+        android:layout_marginTop="@dimen/ui_14_dp"
+        android:text="@string/cart_order_summary" />
+    <LinearLayout
+        android:id="@+id/cartItemsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <!-- Preview-only row. SaleActivity removes this before showing a real cart. -->
+        <include
+            layout="@layout/row_cart_item"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            tools:visibility="visible" />
+    </LinearLayout>
+    <TextView
+        android:id="@+id/txtCartEmpty"
+        tools:visibility="gone"
+        style="@style/Text.Nexa.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_card_soft"
+        android:padding="@dimen/ui_14_dp"
+        android:text="@string/cart_empty" />
+    <TextView
+        style="@style/Text.Nexa.Label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ui_16_dp"
+        android:text="@string/select_product" />
+    <Spinner
+        android:id="@+id/spSaleProduct"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/input_min_height" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <EditText
+            android:id="@+id/etSaleQty"
+            style="@style/Widget.Nexa.Input"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/input_min_height"
+            android:layout_marginEnd="@dimen/ui_8_dp"
+            android:layout_weight="1"
+            android:hint="@string/field_quantity"
+            android:inputType="number" />
+        <EditText
+            android:id="@+id/etSaleUnitPrice"
+            style="@style/Widget.Nexa.Input"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/input_min_height"
+            android:layout_weight="1"
+            android:enabled="false"
+            android:hint="@string/unit_price"
+            android:inputType="numberDecimal" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ui_10_dp"
+        android:orientation="horizontal">
+        <Button
+            android:id="@+id/btnAddSelected"
+            style="@style/Widget.Nexa.Button"
+            android:layout_width="0dp"
+            android:layout_marginEnd="@dimen/ui_8_dp"
+            android:layout_weight="1"
+            android:text="@string/cart_add_selected"
+            android:textSize="@dimen/text_small" />
+        <Button
+            android:id="@+id/btnClearCart"
+            style="@style/Widget.Nexa.ButtonSecondary"
+            android:layout_width="0dp"
+            android:layout_weight="0.65"
+            android:text="@string/cart_clear"
+            android:textSize="@dimen/text_small" />
+    </LinearLayout>
+    <TextView
+        style="@style/Text.Nexa.Label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ui_16_dp"
+        android:text="@string/select_customer" />
+    <Button
+        android:id="@+id/btnSelectCustomer"
+        style="@style/Widget.Nexa.ButtonSecondary"
+        android:layout_width="match_parent"
+        android:layout_marginTop="@dimen/ui_8_dp"
+        android:text="@string/select_customer" />
+    <TextView
+        android:id="@+id/txtSelectedCustomer"
+        style="@style/Text.Nexa.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/ui_6_dp"
+        android:text="@string/customer_selected_default" />
+    <TextView
+        style="@style/Text.Nexa.Label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ui_14_dp"
+        android:text="@string/payment_method" />
+    <RadioGroup
+        android:id="@+id/rgPayment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <RadioButton
+            android:id="@+id/rbPayCash"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/accent_lime"
+            android:checked="true"
+            android:text="@string/pay_cash"
+            android:textSize="@dimen/text_small" />
+        <RadioButton
+            android:id="@+id/rbPayCard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ui_10_dp"
+            android:buttonTint="@color/accent_lime"
+            android:text="@string/pay_card"
+            android:textSize="@dimen/text_small" />
+        <RadioButton
+            android:id="@+id/rbPayCredit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ui_10_dp"
+            android:buttonTint="@color/accent_lime"
+            android:text="@string/pay_credit"
+            android:textSize="@dimen/text_small" />
+    </RadioGroup>
+    <TextView
+        android:id="@+id/txtDiscountValue"
+        style="@style/Text.Nexa.Label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ui_12_dp"
+        android:text="@string/discount_zero" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/sale_discount_note"
+        android:textColor="@color/muted"
+        android:textSize="@dimen/text_tiny" />
+    <SeekBar
+        android:id="@+id/sbDiscount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="50"
+        android:progress="0"
+        android:progressTint="@color/accent_lime"
+        android:thumbTint="@color/accent_lime" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ui_14_dp"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/cart_subtotal"
+            android:textColor="@color/muted" />
+        <TextView
+            android:id="@+id/txtSubtotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/empty_value"
+            android:textColor="@color/ink" />
+    </LinearLayout>
+</LinearLayout>

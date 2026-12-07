@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="@dimen/ui_8_dp">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/ui_110_dp"
+        android:background="@drawable/bg_picture">
+        <ImageView
+            android:id="@+id/imgCatalog"
+            tools:src="@drawable/demo_sneaker_olive"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/catalog"
+            android:scaleType="centerCrop" />
+        <TextView
+            android:id="@+id/txtCatalogStock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/ui_8_dp"
+            android:background="@drawable/bg_stock"
+            android:padding="@dimen/ui_5_dp"
+            android:text="@string/empty_value"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_tiny"
+            tools:text="12 in stock" />
+    </FrameLayout>
+    <TextView
+        android:id="@+id/txtCatalogName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ui_10_dp"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:text="@string/empty_value"
+        android:textColor="@color/ink"
+        android:textSize="@dimen/text_body"
+        tools:text="Urban Runner Sneakers" />
+    <TextView
+        android:id="@+id/txtCatalogCategory"
+        style="@style/Text.Nexa.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ui_2_dp"
+        android:text="@string/empty_value"
+        tools:text="Clothing" />
+    <TextView
+        android:id="@+id/txtCatalogPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ui_6_dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/empty_value"
+        android:textColor="@color/primary"
+        android:textSize="@dimen/text_body"
+        tools:text="Rs 8,000" />
+    <Button
+        android:id="@+id/btnCardAdd"
+        style="@style/Widget.Nexa.ButtonSecondary"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/ui_38_dp"
+        android:layout_marginTop="@dimen/ui_8_dp"
+        android:text="@string/product_add_to_cart"
+        android:textSize="@dimen/text_small" />
+</LinearLayout>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true"
+    tools:context="com.nexapos.app.ProductsActivity"
+    tools:showIn="@layout/preview_products">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_medium">
+        <TextView
+            style="@style/Text.Nexa.Section"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/ui_10_dp"
+            android:layout_marginTop="@dimen/ui_4_dp"
+            android:text="@string/product_list" />
+        <TextView
+            android:id="@+id/txtListTip"
+            style="@style/Text.Nexa.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/ui_8_dp"
+            android:text="@string/tip_product_list" />
+        <ListView
+            android:id="@+id/lvProducts"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/list_height"
+            android:background="@drawable/bg_card"
+            android:divider="@color/border"
+            android:dividerHeight="@dimen/line_height"
+            android:nestedScrollingEnabled="true"
+            android:padding="@dimen/spacing_tiny"
+            tools:listitem="@layout/row_product"
+            tools:itemCount="3" />
+        <TextView
+            style="@style/Text.Nexa.Section"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/ui_10_dp"
+            android:layout_marginTop="@dimen/ui_22_dp"
+            android:text="@string/items_add_heading" />
+        <LinearLayout
+            style="@style/Widget.Nexa.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                style="@style/Text.Nexa.Label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/products_form" />
+            <EditText
+                android:id="@+id/etProductName"
+                style="@style/Widget.Nexa.Input"
+                android:hint="@string/field_product_name"
+                android:inputType="textCapWords" />
+            <TextView
+                style="@style/Text.Nexa.Label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ui_12_dp"
+                android:text="@string/field_category" />
+            <Spinner
+                android:id="@+id/spCategory"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/input_min_height"
+                android:entries="@array/product_categories" />
+            <EditText
+                android:id="@+id/etSalePrice"
+                style="@style/Widget.Nexa.Input"
+                android:hint="@string/field_sale_price"
+                android:inputType="numberDecimal" />
+            <EditText
+                android:id="@+id/etPurchasePrice"
+                style="@style/Widget.Nexa.Input"
+                android:hint="@string/field_purchase_price"
+                android:inputType="numberDecimal" />
+            <EditText
+                android:id="@+id/etProductQty"
+                style="@style/Widget.Nexa.Input"
+                android:hint="@string/field_quantity"
+                android:inputType="number" />
+            <CheckBox
+                android:id="@+id/cbTaxable"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ui_8_dp"
+                android:buttonTint="@color/accent_lime"
+                android:text="@string/taxable_item" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_standard"
+                android:orientation="horizontal">
+                <Button
+                    android:id="@+id/btnAddProduct"
+                    style="@style/Widget.Nexa.Button"
+                    android:layout_width="0dp"
+                    android:layout_marginEnd="@dimen/spacing_small"
+                    android:layout_weight="1"
+                    android:text="@string/add_product" />
+                <Button
+                    android:id="@+id/btnClearProduct"
+                    style="@style/Widget.Nexa.ButtonSecondary"
+                    android:layout_width="0dp"
+                    android:layout_marginStart="@dimen/spacing_small"
+                    android:layout_weight="1"
+                    android:text="@string/clear" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

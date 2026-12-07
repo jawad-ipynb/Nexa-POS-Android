@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_medium">
+
+    <!-- Dark header makes this feel like a real retail checkout. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_sale_hero"
+        android:orientation="vertical"
+        android:padding="@dimen/sale_hero_padding">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sale_hero_eyebrow"
+            android:textColor="@color/accent_lime"
+            android:textSize="@dimen/hero_small_size"
+            android:letterSpacing="0.08" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ui_8_dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/sale_hero_title"
+            android:textColor="@color/white"
+            android:textSize="@dimen/hero_headline_size" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ui_4_dp"
+            android:text="@string/sale_hero_subtitle"
+            android:textColor="@color/on_primary_soft"
+            android:textSize="@dimen/text_small" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_medium"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_hero_pill"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_medium">
+                <TextView
+                    android:id="@+id/txtSaleAvailableCount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/text_title"
+                    android:fontFamily="sans-serif-medium"
+                    tools:text="6" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sale_hero_product_label"
+                    android:textColor="@color/on_primary_soft"
+                    android:textSize="@dimen/text_tiny" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_small"
+                android:layout_weight="1"
+                android:background="@drawable/bg_hero_pill"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_medium">
+                <TextView
+                    android:id="@+id/txtSaleCartCountHero"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/accent_lime"
+                    android:textSize="@dimen/text_title"
+                    android:fontFamily="sans-serif-medium"
+                    tools:text="2" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/sale_hero_cart_label"
+                    android:textColor="@color/on_primary_soft"
+                    android:textSize="@dimen/text_tiny" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Search is connected to the catalog in SaleActivity.java. -->
+    <EditText
+        android:id="@+id/etCatalogSearch"
+        style="@style/Widget.Nexa.Input"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/sale_search_height"
+        android:layout_marginTop="@dimen/spacing_standard"
+        android:background="@drawable/bg_purchase_section"
+        android:drawableStart="@drawable/ic_search"
+        android:drawablePadding="@dimen/spacing_small"
+        android:hint="@string/sale_search_hint"
+        android:inputType="text"
+        android:singleLine="true" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_medium"
+        android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btnFilterAll"
+                style="@style/Widget.Nexa.FilterSelected"
+                android:text="@string/product_all" />
+            <Button android:id="@+id/btnFilterClothing"
+                style="@style/Widget.Nexa.Filter"
+                android:text="@string/product_clothing" />
+            <Button android:id="@+id/btnFilterElectronics"
+                style="@style/Widget.Nexa.Filter"
+                android:text="@string/product_electronics" />
+            <Button android:id="@+id/btnFilterGrocery"
+                style="@style/Widget.Nexa.Filter"
+                android:text="@string/product_grocery" />
+            <Button android:id="@+id/btnFilterOther"
+                style="@style/Widget.Nexa.Filter"
+                android:text="@string/product_other" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_large"
+        android:layout_marginBottom="@dimen/spacing_small"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sale_catalog_heading"
+            android:textColor="@color/ink"
+            android:fontFamily="sans-serif-medium"
+            android:textSize="@dimen/sale_section_size" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ui_3_dp"
+            android:text="@string/sale_catalog_subtitle"
+            android:textColor="@color/muted"
+            android:textSize="@dimen/text_small" />
+    </LinearLayout>
+
+    <!-- Rows are previewed in XML, but SaleActivity replaces them with live products. -->
+    <GridLayout
+        android:id="@+id/gridCatalog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:useDefaultMargins="false">
+        <include
+            layout="@layout/row_catalog_item"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="@dimen/sale_catalog_card_margin"
+            android:visibility="gone"
+            tools:visibility="visible" />
+        <include
+            layout="@layout/row_catalog_item"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_margin="@dimen/sale_catalog_card_margin"
+            android:visibility="gone"
+            tools:visibility="visible" />
+    </GridLayout>
+</LinearLayout>

@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    tools:context="com.nexapos.app.PurchaseActivity">
+
+    <RelativeLayout
+        android:id="@+id/transactionTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bg_checkout_footer"
+        android:elevation="@dimen/footer_elevation"
+        android:padding="@dimen/sale_footer_spacing">
+
+        <LinearLayout
+            android:id="@+id/purchaseTotalRow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/purchase_footer_overline"
+                    android:textColor="@color/muted"
+                    android:textSize="@dimen/text_tiny" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/ui_2_dp"
+                    android:text="@string/purchase_footer_note"
+                    android:textColor="@color/muted"
+                    android:textSize="@dimen/text_tiny" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/txtPurchaseTotal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/empty_value"
+                android:textSize="@dimen/text_metric"
+                android:textColor="@color/ink"
+                tools:text="Rs 24,000" />
+        </LinearLayout>
+        <Button
+            android:id="@+id/btnCompletePurchase"
+            style="@style/Widget.Nexa.Button"
+            android:layout_width="match_parent"
+            android:layout_below="@id/purchaseTotalRow"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginTop="@dimen/spacing_small"
+            android:text="@string/complete_purchase" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:id="@+id/purchaseScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentTop="true"
+        android:layout_above="@id/transactionTotal"
+        android:fillViewport="true"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_medium">
+
+            <!-- Purchase identity hero -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_purchase_hero"
+                android:orientation="vertical"
+                android:padding="@dimen/purchase_hero_padding">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/purchase_hero_eyebrow"
+                    android:textColor="@color/accent_lime"
+                    android:textSize="@dimen/hero_small_size"
+                    android:letterSpacing="0.08" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/ui_8_dp"
+                    android:text="@string/purchase_hero_title"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/hero_headline_size"
+                    android:fontFamily="sans-serif-medium" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/ui_4_dp"
+                    android:text="@string/purchase_hero_subtitle"
+                    android:textColor="@color/on_primary_soft"
+                    android:textSize="@dimen/text_small" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:background="@drawable/bg_hero_pill"
+                    android:paddingStart="@dimen/spacing_medium"
+                    android:paddingEnd="@dimen/spacing_medium"
+                    android:paddingTop="@dimen/spacing_small"
+                    android:paddingBottom="@dimen/spacing_small"
+                    android:text="@string/purchase_status_badge"
+                    android:textColor="@color/accent_lime"
+                    android:textSize="@dimen/pill_text_size" />
+            </LinearLayout>
+
+            <!-- Three-step purchase flow -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/purchase_steps_height"
+                android:layout_marginTop="@dimen/spacing_medium"
+                android:gravity="center"
+                android:background="@drawable/bg_purchase_section"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="@string/purchase_step_one"
+                    android:textColor="@color/success"
+                    android:textSize="@dimen/text_tiny" />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="@string/purchase_step_two"
+                    android:textColor="@color/ink"
+                    android:textSize="@dimen/text_tiny" />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="@string/purchase_step_three"
+                    android:textColor="@color/muted"
+                    android:textSize="@dimen/text_tiny" />
+            </LinearLayout>
+
+            <!-- Complete purchase entry form -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_medium"
+                android:background="@drawable/bg_purchase_section"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_standard">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/purchase_form_heading"
+                    android:textColor="@color/ink"
+                    android:textSize="@dimen/sale_section_size"
+                    android:fontFamily="sans-serif-medium" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/ui_3_dp"
+                    android:text="@string/purchase_form_subtitle"
+                    android:textSize="@dimen/text_small"
+                    android:textColor="@color/muted" />
+
+                <TextView
+                    style="@style/Text.Nexa.Label"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_large"
+                    android:text="@string/purchase_product_caption" />
+                <Spinner
+                    android:id="@+id/spPurchaseProduct"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/input_min_height"
+                    android:layout_marginTop="@dimen/purchase_label_gap"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="@dimen/spacing_medium"
+                    android:paddingEnd="@dimen/spacing_medium"
+                    tools:entries="@array/product_categories" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:orientation="horizontal">
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="@dimen/spacing_small"
+                        android:orientation="vertical">
+                        <TextView
+                            style="@style/Text.Nexa.Label"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/purchase_qty_caption" />
+                        <EditText
+                            android:id="@+id/etPurchaseQty"
+                            style="@style/Widget.Nexa.Input"
+                            android:layout_width="match_parent"
+                            android:hint="@string/field_quantity"
+                            android:inputType="number"
+                            tools:text="4" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="@dimen/spacing_small"
+                        android:orientation="vertical">
+                        <TextView
+                            style="@style/Text.Nexa.Label"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/purchase_price_caption" />
+                        <EditText
+                            android:id="@+id/etPurchaseUnitPrice"
+                            style="@style/Widget.Nexa.Input"
+                            android:layout_width="match_parent"
+                            android:hint="@string/price_paid"
+                            android:inputType="numberDecimal"
+                            tools:text="6000.00" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Quantity change preview changes live in PurchaseActivity. -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_medium"
+                android:background="@drawable/bg_purchase_section"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_standard">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/purchase_stock_caption"
+                    android:textColor="@color/ink"
+                    android:textSize="@dimen/sale_section_size"
+                    android:fontFamily="sans-serif-medium" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:orientation="horizontal">
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/purchase_preview_height"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="@dimen/spacing_small"
+                        android:background="@drawable/bg_stat_tile"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical"
+                        android:padding="@dimen/purchase_info_pad">
+                        <TextView
+                            android:id="@+id/txtPurchaseCurrentStock"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/purchase_stock_placeholder"
+                            android:fontFamily="sans-serif-medium"
+                            android:textColor="@color/ink"
+                            android:textSize="@dimen/text_title"
+                            tools:text="24 units" />
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_small"
+                            android:text="@string/purchase_current_stock"
+                            android:textColor="@color/muted"
+                            android:textSize="@dimen/text_small" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/purchase_preview_height"
+                        android:layout_weight="1"
+                        android:layout_marginStart="@dimen/spacing_small"
+                        android:background="@drawable/bg_stat_tile"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical"
+                        android:padding="@dimen/purchase_info_pad">
+                        <TextView
+                            android:id="@+id/txtPurchaseProjectedStock"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/purchase_stock_placeholder"
+                            android:textColor="@color/success"
+                            android:fontFamily="sans-serif-medium"
+                            android:textSize="@dimen/text_title"
+                            tools:text="28 units" />
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_small"
+                            android:text="@string/purchase_projected_stock"
+                            android:textColor="@color/muted"
+                            android:textSize="@dimen/text_small" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Status toggle is the exact required Assignment 02 control. -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_medium"
+                android:background="@drawable/bg_purchase_section"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_standard">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/purchase_payment_heading"
+                    android:textColor="@color/ink"
+                    android:fontFamily="sans-serif-medium"
+                    android:textSize="@dimen/sale_section_size" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/ui_4_dp"
+                    android:text="@string/purchase_payment_hint"
+                    android:textColor="@color/muted"
+                    android:textSize="@dimen/text_small" />
+                <ToggleButton
+                    android:id="@+id/tbPaid"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_height"
+                    android:layout_marginTop="@dimen/spacing_medium"
+                    android:background="@drawable/bg_toggle"
+                    android:checked="true"
+                    android:textColor="@color/ink"
+                    android:textOff="@string/unpaid"
+                    android:textOn="@string/paid" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_medium"
+                android:layout_marginBottom="@dimen/spacing_large"
+                android:background="@drawable/bg_purchase_section"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="@dimen/spacing_standard">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/purchase_total_heading"
+                        android:textColor="@color/ink"
+                        android:fontFamily="sans-serif-medium"
+                        android:textSize="@dimen/text_label" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/ui_4_dp"
+                        android:text="@string/purchase_total_caption"
+                        android:textColor="@color/muted"
+                        android:textSize="@dimen/text_small" />
+                </LinearLayout>
+                <TextView
+                    android:id="@+id/txtPurchaseSubtotal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/empty_value"
+                    android:textColor="@color/ink"
+                    android:fontFamily="sans-serif-medium"
+                    android:textSize="@dimen/text_title"
+                    tools:text="Rs 24,000" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

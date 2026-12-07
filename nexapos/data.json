@@ -1,0 +1,16 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Ipone",
+            "category": "Electronics",
+            "sale_price": 50000,
+            "purchase_price": 550000,
+            "quantity": 2,
+            "taxable": true
+        }
+    ],
+    "customers": [],
+    "sales": [],
+    "purchases": []
+}

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_checkout_footer"
+    android:elevation="@dimen/footer_elevation"
+    android:padding="@dimen/sale_footer_spacing">
+
+    <LinearLayout
+        android:id="@+id/saleTotalRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sale_footer_overline"
+                android:textColor="@color/muted"
+                android:textSize="@dimen/text_tiny"
+                android:letterSpacing="0.06" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ui_2_dp"
+                android:text="@string/sale_footer_note"
+                android:textColor="@color/muted"
+                android:textSize="@dimen/text_tiny" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/txtSaleTotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/empty_value"
+            android:textColor="@color/ink"
+            android:textSize="@dimen/text_metric"
+            android:fontFamily="sans-serif-medium"
+            tools:text="Rs 7,200" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnCompleteSale"
+        style="@style/Widget.Nexa.Button"
+        android:layout_width="match_parent"
+        android:layout_below="@id/saleTotalRow"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginTop="@dimen/spacing_small"
+        android:text="@string/complete_sale" />
+</RelativeLayout>

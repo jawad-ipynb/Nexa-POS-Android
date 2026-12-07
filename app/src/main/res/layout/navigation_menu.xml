@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:scrollbars="none"
+    android:background="@color/drawer_background"
+    tools:context="com.nexapos.app.DashboardActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_medium">
+        <TextView
+            style="@style/Text.Nexa.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_small"
+            android:layout_marginTop="@dimen/spacing_small"
+            android:paddingStart="@dimen/spacing_medium"
+            android:text="@string/nav_catalog_group"
+            android:textColor="@color/drawer_muted" />
+        <TextView
+            android:id="@+id/navDashboard"
+            style="@style/Widget.Nexa.NavItem"
+            android:drawableStart="@drawable/ic_tab_dashboard"
+            android:text="@string/nav_dashboard" />
+        <TextView
+            android:id="@+id/navInventory"
+            style="@style/Widget.Nexa.NavItem"
+            android:drawableStart="@drawable/ic_products"
+            android:text="@string/nav_inventory" />
+        <TextView
+            android:id="@+id/navCustomers"
+            style="@style/Widget.Nexa.NavItem"
+            android:drawableStart="@drawable/ic_customers"
+            android:text="@string/module_customers" />
+        <!-- Flexible space anchors Sales, Purchases and Reports at the bottom.
+             When submenus expand, ScrollView provides access to every item. -->
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/line_height"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            android:layout_marginTop="@dimen/spacing_medium"
+            android:background="@color/ink_soft" />
+        <TextView
+            style="@style/Text.Nexa.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_small"
+            android:paddingStart="@dimen/spacing_medium"
+            android:text="@string/nav_reporting_group"
+            android:textColor="@color/drawer_muted" />
+        <TextView
+            android:id="@+id/navSalesGroup"
+            style="@style/Widget.Nexa.NavItem"
+            android:drawableStart="@drawable/ic_sale"
+            android:text="@string/nav_sales" />
+        <LinearLayout
+            android:id="@+id/navSalesChildren"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/navNewSale"
+                style="@style/Widget.Nexa.NavSubItem"
+                android:text="@string/nav_new_sale" />
+            <TextView
+                android:id="@+id/navSalesReport"
+                style="@style/Widget.Nexa.NavSubItem"
+                android:text="@string/report_sales" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/navPurchaseGroup"
+            style="@style/Widget.Nexa.NavItem"
+            android:drawableStart="@drawable/ic_purchase"
+            android:text="@string/nav_purchases" />
+        <LinearLayout
+            android:id="@+id/navPurchaseChildren"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/navNewPurchase"
+                style="@style/Widget.Nexa.NavSubItem"
+                android:text="@string/nav_new_purchase" />
+            <TextView
+                android:id="@+id/navPurchaseReport"
+                style="@style/Widget.Nexa.NavSubItem"
+                android:text="@string/report_purchases" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/navReportsGroup"
+            style="@style/Widget.Nexa.NavItem"
+            android:drawableStart="@drawable/ic_reports"
+            android:text="@string/nav_reports" />
+        <LinearLayout
+            android:id="@+id/navReportsChildren"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/navReportsSales"
+                style="@style/Widget.Nexa.NavSubItem"
+                android:text="@string/report_sales" />
+            <TextView
+                android:id="@+id/navReportsPurchases"
+                style="@style/Widget.Nexa.NavSubItem"
+                android:text="@string/report_purchases" />
+            <TextView
+                android:id="@+id/navReportsStock"
+                style="@style/Widget.Nexa.NavSubItem"
+                android:text="@string/report_stock" />
+        </LinearLayout>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/line_height"
+            android:layout_marginBottom="@dimen/spacing_standard"
+            android:layout_marginTop="@dimen/spacing_large"
+            android:background="@color/ink_soft" />
+        <TextView
+            style="@style/Text.Nexa.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/nav_in_memory"
+            android:textColor="@color/drawer_muted" />
+    </LinearLayout>
+</ScrollView>

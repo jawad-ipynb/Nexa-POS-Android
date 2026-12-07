@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nexa POS</string>
+    <!-- Server address: http://10.0.2.2/nexapos/ on the emulator, http://PC-IP/nexapos/ on a real phone -->
+    <string name="api_base_url">http://10.0.2.2/nexapos/</string>
+    <string name="toast_cannot_connect">Cannot connect to server</string>
+    <string name="sale_done_total">Sale completed. Total: %1$s</string>
+    <string name="brand">Nexa POS</string>
+    <string name="brand_letter">N</string>
+    <string name="welcome">Smart retail, simplified</string>
+    <string name="dashboard_caption">Retail workspace · live server data</string>
+    <string name="overview">Overview</string>
+    <string name="modules">Explore your workspace</string>
+    <string name="metric_sales">Total sales</string>
+    <string name="metric_purchases">Total purchases</string>
+    <string name="metric_stock">Stock value</string>
+    <string name="module_products">Products</string>
+    <string name="module_customers">Customers</string>
+    <string name="module_sale">Sale</string>
+    <string name="module_purchase">Purchase</string>
+    <string name="module_reports">Reports</string>
+    <string name="products_intro">Create, view, and manage products</string>
+    <string name="customers_intro">Keep customers in one place</string>
+    <string name="sale_intro">Select products and finish checkout</string>
+    <string name="purchase_intro">Restock products and record costs</string>
+    <string name="reports_intro">Track sales, purchases, and inventory</string>
+    <string name="back">Back</string>
+    <string name="products_form">Product information</string>
+    <string name="customers_form">Customer information</string>
+    <string name="field_product_name">Product name</string>
+    <string name="field_category">Category</string>
+    <string name="field_sale_price">Sale price (Rs)</string>
+    <string name="field_purchase_price">Purchase price (Rs)</string>
+    <string name="field_quantity">Quantity</string>
+    <string name="field_name">Full name</string>
+    <string name="field_phone">Phone number</string>
+    <string name="field_address">Address</string>
+    <string name="field_customer_type">Customer type</string>
+    <string name="customer_retail">Retail</string>
+    <string name="customer_wholesale">Wholesale</string>
+    <string name="taxable_item">Taxable item</string>
+    <string name="add_product">Add product</string>
+    <string name="add_customer">Add customer</string>
+    <string name="clear">Clear</string>
+    <string name="product_list">All products</string>
+    <string name="customer_list">All customers</string>
+    <string name="tip_product_list">Long press a product to delete it</string>
+    <string name="tip_customer_list">Tap to select · Long press to call</string>
+    <string name="tip_customer_normal">Tap to view · Long press to call</string>
+    <string name="select_product">Select product</string>
+    <string name="select_customer">Select customer</string>
+    <string name="customer_selected_default">Walk-in customer</string>
+    <string name="payment_method">Payment method</string>
+    <string name="discount_value">Discount: %1$d%%</string>
+    <string name="complete_sale">Complete sale</string>
+    <string name="complete_purchase">Complete purchase</string>
+    <string name="total">Total</string>
+    <string name="unit_price">Unit price (Rs)</string>
+    <string name="price_paid">Purchase unit price (Rs)</string>
+    <string name="payment_status">Payment status</string>
+    <string name="paid">Paid</string>
+    <string name="unpaid">Unpaid</string>
+    <string name="report_type">Report type</string>
+    <string name="report_sales">Sales Report</string>
+    <string name="report_purchases">Purchase Report</string>
+    <string name="report_stock">Stock Report</string>
+    <string name="empty_value">—</string>
+    <string name="money_format">Rs %1$,.2f</string>
+    <string name="item_sale_format">%1$s  •  %2$d × %3$s\n%4$s  •  %5$s  •  %6$s</string>
+    <string name="item_purchase_format">%1$s  •  %2$d × %3$s\n%4$s  •  %5$s</string>
+    <string name="item_stock_format">%1$s  •  %2$s\nQty: %3$d  •  Cost: %4$s</string>
+    <string name="product_details_format">%1$s  ·  %2$s</string>
+    <string name="product_quantity_format">Stock: %1$d</string>
+    <string name="toast_required_product">Complete all product fields.</string>
+    <string name="toast_invalid_values">Enter valid positive prices and quantities.</string>
+    <string name="toast_duplicate_product">A product with that name already exists.</string>
+    <string name="toast_product_added">Product added successfully.</string>
+    <string name="toast_product_deleted">Product deleted.</string>
+    <string name="toast_required_customer">Enter customer name, phone and address.</string>
+    <string name="toast_customer_added">Customer added successfully.</string>
+    <string name="toast_no_product">Add a product before continuing.</string>
+    <string name="toast_enter_quantity">Enter a valid quantity greater than zero.</string>
+    <string name="toast_insufficient_stock">Not enough stock to complete this sale.</string>
+    <string name="toast_sale_completed">Sale completed successfully.</string>
+    <string name="toast_purchase_completed">Purchase completed successfully.</string>
+    <string name="toast_invalid_purchase_price">Enter a valid positive purchase price.</string>
+    <string name="toast_customer_tapped">Customer: %1$s</string>
+    <string name="toast_no_phone">No valid phone number available.</string>
+    <string name="report_empty">No records yet. Start by adding products or creating a sale.</string>
+    <string name="not_specified">Not specified</string>
+    <string-array name="product_categories">
+        <item>Grocery</item>
+        <item>Electronics</item>
+        <item>Clothing</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="payment_methods">
+        <item>Cash</item>
+        <item>Card</item>
+        <item>Credit</item>
+    </string-array>
+    <string-array name="report_types">
+        <item>@string/report_sales</item>
+        <item>@string/report_purchases</item>
+        <item>@string/report_stock</item>
+    </string-array>
+    <string name="pay_cash">Cash</string>
+    <string name="pay_card">Card</string>
+    <string name="pay_credit">Credit</string>
+    <string name="discount_zero" formatted="false">Discount: 0%</string>
+    <string name="numeric_price">%1$.2f</string>
+    <string name="create_transaction">Create Transaction</string>
+    <string name="create_transaction_short">New transaction</string>
+    <string name="catalog">Product catalog</string>
+    <string name="catalog_hint">Select a product to add it to the cart</string>
+    <string name="detail_transaction">Detail Transaction</string>
+    <string name="product_all">All Products</string>
+    <string name="product_clothing">Clothing</string>
+    <string name="product_electronics">Electronics</string>
+    <string name="product_grocery">Grocery</string>
+    <string name="product_other">Other</string>
+    <string name="product_add_to_cart">+ Add to cart</string>
+    <string name="cart_empty">Your cart is empty. Add a product to start.</string>
+    <string name="cart_item_count">%1$d items in cart</string>
+    <string name="cart_subtotal">Subtotal</string>
+    <string name="cart_discount">Discount</string>
+    <string name="stock_badge">%1$d in stock</string>
+    <string name="cart_add_selected">Add selected product</string>
+    <string name="cart_clear">Clear cart</string>
+    <string name="cart_qty_minus">−</string>
+    <string name="cart_qty_plus">+</string>
+    <string name="cart_remove">Remove</string>
+    <string name="label_demo">Demo catalog</string>
+    <string name="demo_note">Sample products for preview. Data resets when the app closes.</string>
+    <string name="dash_tag">RETAIL CONTROL CENTER</string>
+    <string name="dash_headline">Make every sale feel simple.</string>
+    <string name="dash_subtitle">An elegant workspace for products, customers, transactions and insights.</string>
+    <string name="dash_new_sale">Start selling</string>
+    <string name="dash_manage">Open products  ↗</string>
+    <string name="dashboard_navigation">QUICK ACCESS</string>
+    <string name="side_initials">N</string>
+    <string name="checkout_success">Transaction completed. Inventory updated.</string>
+    <string name="checkout_out_of_stock">Requested quantity exceeds available stock.</string>
+    <string name="cart_stock_limit">Only %1$d units are available.</string>
+    <string name="cart_added">Added to cart</string>
+    <string name="cart_order_summary">Order summary</string>
+    <string name="about_session">Sales and customers stay in memory for this session only.</string>
+    <string name="nav_back_icon">‹</string>
+    <string name="nav_home_icon">⌂</string>
+    <string name="nav_grid_icon">▦</string>
+    <string name="nav_cart_icon">◫</string>
+    <!-- Shared hamburger navigation -->
+    <string name="nav_open">Open navigation menu</string>
+    <string name="nav_close">Close navigation menu</string>
+    <string name="nav_brand_subtitle">Smart retail, simplified</string>
+    <string name="nav_demo_mode">Demo mode</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_inventory">Items</string>
+    <string name="nav_sales">Sales  ▾</string>
+    <string name="nav_purchases">Purchases  ▾</string>
+    <string name="nav_reports">Reports  ▾</string>
+    <string name="nav_new_sale">Start Selling</string>
+    <string name="nav_new_purchase">New Purchase</string>
+    <string name="nav_catalog_group">Workspace</string>
+    <string name="nav_reporting_group">Transactions &amp; reports</string>
+    <string name="nav_in_memory">Session data only • No database yet</string>
+    <string name="nav_close_symbol">×</string>
+
+    <!-- ===== Mobile layout (red app bar + bottom tabs) ===== -->
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_sales">Sales Orders</string>
+    <string name="tab_purchases">Purchases</string>
+    <string name="tab_items">Items</string>
+    <string name="tab_more">More</string>
+    <string name="title_select_customer">Select Customer</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_back">Back</string>
+
+    <!-- Dashboard -->
+    <string name="section_sales_activity">Sales Activity</string>
+    <string name="activity_units_sold">Units Sold</string>
+    <string name="activity_sales_orders">Sales Orders</string>
+    <string name="activity_unpaid_purchases">Unpaid Purchases</string>
+    <string name="activity_total_sales">Total Sales</string>
+    <string name="section_inventory_summary">Inventory Summary</string>
+    <string name="section_in_quantity">(In Quantity)</string>
+    <string name="inventory_in_hand">In Hand</string>
+    <string name="inventory_received">Received</string>
+    <string name="section_product_details">Product Details</string>
+    <string name="detail_active_items">Active Items</string>
+    <string name="detail_low_stock">Low Stock Items</string>
+    <string name="detail_stock_value">Stock Value</string>
+    <string name="detail_total_purchases">Total Purchases</string>
+    <string name="section_quick_actions">Quick Actions</string>
+    <string name="quick_new_sale">Start selling</string>
+    <string name="whole_number">%1$,d</string>
+
+    <!-- Notifications -->
+    <string name="notify_title">Notifications</string>
+    <string name="notify_none">You are all caught up. No low stock or unpaid purchases.</string>
+    <string name="notify_low_stock">Low stock: %1$s (%2$d left)</string>
+    <string name="notify_unpaid">%1$d unpaid purchase(s) waiting for payment</string>
+    <string name="notify_close">Close</string>
+
+    <!-- More tab -->
+    <string name="more_contacts">Contacts</string>
+    <string name="more_reports">Reports</string>
+    <string name="more_shortcuts">Shortcuts</string>
+    <string name="more_brand_caption">Smart retail, simplified</string>
+    <string name="more_start_selling">Start Selling</string>
+    <string name="more_new_purchase">New Purchase</string>
+
+    <!-- Screen titles in the red app bar -->
+    <string name="title_sales">Sales Orders</string>
+    <string name="title_purchase">New Purchase</string>
+    <string name="title_reports">Reports</string>
+    <string name="title_customers">Customers</string>
+    <string name="title_items">Items</string>
+    <string name="title_more">More</string>
+    <string name="items_add_heading">Add item</string>
+
+    <!-- Creative Sale and Purchase screens; every visible label is a resource. -->
+    <string name="sale_hero_eyebrow">NEXA CHECKOUT  /  LIVE SESSION</string>
+    <string name="sale_hero_title">Create a sale</string>
+    <string name="sale_hero_subtitle">Browse your catalog, build an order, and check out in seconds.</string>
+    <string name="sale_hero_product_label">Products ready</string>
+    <string name="sale_hero_cart_label">Items in cart</string>
+    <string name="sale_search_hint">Search products by name or category</string>
+    <string name="sale_catalog_heading">Shop the catalog</string>
+    <string name="sale_catalog_subtitle">Tap any item to add it to your order</string>
+    <string name="sale_catalog_tag">POPULAR PICKS</string>
+    <string name="sale_checkout_eyebrow">CHECKOUT DETAILS</string>
+    <string name="sale_customer_caption">Customer and payment</string>
+    <string name="sale_quantity_caption">Add quantity</string>
+    <string name="sale_footer_overline">TOTAL PAYMENT</string>
+    <string name="sale_footer_note">Inventory updates when you complete the sale</string>
+    <string name="sale_discount_note">Drag to choose a discount from 0% to 50%</string>
+    <string name="sale_order_step">01 / ORDER</string>
+    <string name="sale_payment_step">02 / PAYMENT</string>
+    <string name="sale_confirm_step">03 / COMPLETE</string>
+    <string name="purchase_hero_eyebrow">NEXA INVENTORY  /  RESTOCK</string>
+    <string name="purchase_hero_title">New purchase</string>
+    <string name="purchase_hero_subtitle">Bring new stock in and keep your inventory accurate.</string>
+    <string name="purchase_status_badge">STOCK IN</string>
+    <string name="purchase_form_heading">Purchase details</string>
+    <string name="purchase_form_subtitle">Choose a product and enter the stock you received.</string>
+    <string name="purchase_product_caption">Product to restock</string>
+    <string name="purchase_qty_caption">Quantity received</string>
+    <string name="purchase_price_caption">Unit cost (Rs)</string>
+    <string name="purchase_stock_caption">Stock impact</string>
+    <string name="purchase_current_stock">In stock now</string>
+    <string name="purchase_projected_stock">After purchase</string>
+    <string name="purchase_stock_placeholder">0 units</string>
+    <string name="purchase_stock_quantity">%1$d units</string>
+    <string name="purchase_payment_heading">Payment status</string>
+    <string name="purchase_payment_hint">Select Paid if you have settled this purchase.</string>
+    <string name="purchase_total_heading">Purchase summary</string>
+    <string name="purchase_total_caption">Quantity × unit cost</string>
+    <string name="purchase_footer_overline">PURCHASE TOTAL</string>
+    <string name="purchase_footer_note">Stock will increase after confirming purchase</string>
+    <string name="purchase_step_one">01  SELECT</string>
+    <string name="purchase_step_two">02  RESTOCK</string>
+    <string name="purchase_step_three">03  COMPLETE</string>
+</resources>

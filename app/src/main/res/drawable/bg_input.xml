@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white"/>
+            <corners android:radius="@dimen/radius_card"/>
+            <stroke android:width="@dimen/ui_2_dp" android:color="@color/primary"/>
+        </shape>
+    </item>
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bg"/>
+            <corners android:radius="@dimen/radius_card"/>
+            <stroke android:width="@dimen/ui_1_dp" android:color="@color/border"/>
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white"/>
+            <corners android:radius="@dimen/radius_card"/>
+            <stroke android:width="@dimen/ui_1_dp" android:color="@color/input_border"/>
+        </shape>
+    </item>
+</selector>

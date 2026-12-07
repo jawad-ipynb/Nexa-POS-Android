@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true"
+    tools:showIn="@layout/preview_more">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_medium">
+        <!-- Brand card -->
+        <LinearLayout
+            style="@style/Widget.Nexa.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="@dimen/ui_48_dp"
+                android:layout_height="@dimen/ui_48_dp"
+                android:background="@drawable/bg_circle_primary"
+                android:gravity="center"
+                android:text="@string/side_initials"
+                android:textColor="@color/white"
+                android:textSize="@dimen/ui_24_sp"
+                android:textStyle="bold" />
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingStart="@dimen/ui_14_dp">
+                <TextView
+                    style="@style/Text.Nexa.Section"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/brand" />
+                <TextView
+                    style="@style/Text.Nexa.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/more_brand_caption" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView
+            style="@style/Text.Nexa.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/ui_8_dp"
+            android:layout_marginTop="@dimen/ui_20_dp"
+            android:text="@string/more_contacts" />
+        <LinearLayout
+            style="@style/Widget.Nexa.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="0dp">
+            <TextView
+                android:id="@+id/moreCustomers"
+                style="@style/Widget.Nexa.MoreRow"
+                android:drawableStart="@drawable/ic_customers"
+                android:text="@string/module_customers" />
+        </LinearLayout>
+        <TextView
+            style="@style/Text.Nexa.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/ui_8_dp"
+            android:layout_marginTop="@dimen/ui_20_dp"
+            android:text="@string/more_reports" />
+        <LinearLayout
+            style="@style/Widget.Nexa.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="0dp">
+            <TextView
+                android:id="@+id/moreSalesReport"
+                style="@style/Widget.Nexa.MoreRow"
+                android:drawableStart="@drawable/ic_reports"
+                android:text="@string/report_sales" />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/line_height"
+                android:layout_marginStart="@dimen/ui_60_dp"
+                android:background="@color/border" />
+            <TextView
+                android:id="@+id/morePurchaseReport"
+                style="@style/Widget.Nexa.MoreRow"
+                android:drawableStart="@drawable/ic_reports"
+                android:text="@string/report_purchases" />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/line_height"
+                android:layout_marginStart="@dimen/ui_60_dp"
+                android:background="@color/border" />
+            <TextView
+                android:id="@+id/moreStockReport"
+                style="@style/Widget.Nexa.MoreRow"
+                android:drawableStart="@drawable/ic_reports"
+                android:text="@string/report_stock" />
+        </LinearLayout>
+        <TextView
+            style="@style/Text.Nexa.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/ui_8_dp"
+            android:layout_marginTop="@dimen/ui_20_dp"
+            android:text="@string/more_shortcuts" />
+        <LinearLayout
+            style="@style/Widget.Nexa.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="0dp">
+            <TextView
+                android:id="@+id/moreNewSale"
+                style="@style/Widget.Nexa.MoreRow"
+                android:drawableStart="@drawable/ic_sale"
+                android:text="@string/more_start_selling" />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/line_height"
+                android:layout_marginStart="@dimen/ui_60_dp"
+                android:background="@color/border" />
+            <TextView
+                android:id="@+id/moreNewPurchase"
+                style="@style/Widget.Nexa.MoreRow"
+                android:drawableStart="@drawable/ic_purchase"
+                android:text="@string/more_new_purchase" />
+        </LinearLayout>
+        <TextView
+            style="@style/Text.Nexa.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ui_20_dp"
+            android:gravity="center"
+            android:text="@string/about_session" />
+    </LinearLayout>
+</ScrollView>

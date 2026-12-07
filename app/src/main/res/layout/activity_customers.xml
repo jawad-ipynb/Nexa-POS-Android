@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true"
+    tools:context="com.nexapos.app.CustomersActivity"
+    tools:showIn="@layout/preview_customers">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_medium">
+        <TextView
+            style="@style/Text.Nexa.Section"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/ui_10_dp"
+            android:layout_marginTop="@dimen/ui_4_dp"
+            android:text="@string/customer_list" />
+        <TextView
+            android:id="@+id/txtListTip"
+            style="@style/Text.Nexa.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/ui_8_dp"
+            android:text="@string/tip_customer_normal" />
+        <ListView
+            android:id="@+id/lvCustomers"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/list_height"
+            android:background="@drawable/bg_card"
+            android:divider="@color/border"
+            android:dividerHeight="@dimen/line_height"
+            android:nestedScrollingEnabled="true"
+            android:padding="@dimen/spacing_tiny"
+            tools:listitem="@layout/row_simple"
+            tools:itemCount="3" />
+        <TextView
+            style="@style/Text.Nexa.Section"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/ui_10_dp"
+            android:layout_marginTop="@dimen/ui_22_dp"
+            android:text="@string/add_customer" />
+        <LinearLayout
+            style="@style/Widget.Nexa.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                style="@style/Text.Nexa.Label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/customers_form" />
+            <EditText
+                android:id="@+id/etCustomerName"
+                style="@style/Widget.Nexa.Input"
+                android:hint="@string/field_name"
+                android:inputType="textCapWords" />
+            <EditText
+                android:id="@+id/etCustomerPhone"
+                style="@style/Widget.Nexa.Input"
+                android:hint="@string/field_phone"
+                android:inputType="phone" />
+            <EditText
+                android:id="@+id/etCustomerAddress"
+                style="@style/Widget.Nexa.Input"
+                android:gravity="top"
+                android:hint="@string/field_address"
+                android:inputType="textMultiLine"
+                android:minLines="2"
+                android:paddingBottom="@dimen/ui_10_dp"
+                android:paddingTop="@dimen/ui_10_dp"
+                android:singleLine="false" />
+            <TextView
+                style="@style/Text.Nexa.Label"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ui_12_dp"
+                android:text="@string/field_customer_type" />
+            <RadioGroup
+                android:id="@+id/rgCustomerType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <RadioButton
+                    android:id="@+id/rbRetail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/accent_lime"
+                    android:checked="true"
+                    android:text="@string/customer_retail" />
+                <RadioButton
+                    android:id="@+id/rbWholesale"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/spacing_standard"
+                    android:buttonTint="@color/accent_lime"
+                    android:text="@string/customer_wholesale" />
+            </RadioGroup>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_standard"
+                android:orientation="horizontal">
+                <Button
+                    android:id="@+id/btnAddCustomer"
+                    style="@style/Widget.Nexa.Button"
+                    android:layout_width="0dp"
+                    android:layout_marginEnd="@dimen/spacing_small"
+                    android:layout_weight="1"
+                    android:text="@string/add_customer" />
+                <Button
+                    android:id="@+id/btnClearCustomer"
+                    style="@style/Widget.Nexa.ButtonSecondary"
+                    android:layout_width="0dp"
+                    android:layout_marginStart="@dimen/spacing_small"
+                    android:layout_weight="1"
+                    android:text="@string/clear" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

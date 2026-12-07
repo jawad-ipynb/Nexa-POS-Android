@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_medium"
+    tools:context="com.nexapos.app.ReportsActivity"
+    tools:showIn="@layout/preview_reports">
+    <LinearLayout
+        style="@style/Widget.Nexa.Card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            style="@style/Text.Nexa.Label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/report_type" />
+        <Spinner
+            android:id="@+id/spReportType"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/input_min_height"
+            android:entries="@array/report_types" />
+    </LinearLayout>
+    <ListView
+        android:id="@+id/lvReport"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/spacing_medium"
+        android:layout_weight="1"
+        android:background="@drawable/bg_card"
+        android:divider="@color/border"
+        android:dividerHeight="@dimen/line_height"
+        android:padding="@dimen/spacing_tiny"
+        tools:listitem="@layout/row_simple"
+        tools:itemCount="4" />
+    <LinearLayout
+        style="@style/Widget.Nexa.Card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_small"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <TextView
+            style="@style/Text.Nexa.Label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/total" />
+        <TextView
+            android:id="@+id/txtReportTotal"
+            style="@style/Text.Nexa.Metric"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/empty_value" />
+    </LinearLayout>
+</LinearLayout>

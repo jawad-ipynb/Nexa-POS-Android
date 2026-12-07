@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/ui_8_dp"
+    android:background="@drawable/bg_card"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="@dimen/ui_6_dp">
+    <ImageView
+        android:id="@+id/imgCart"
+        tools:src="@drawable/demo_sneaker_olive"
+        android:layout_width="@dimen/ui_54_dp"
+        android:layout_height="@dimen/ui_62_dp"
+        android:background="@drawable/bg_picture"
+        android:contentDescription="@string/catalog"
+        android:scaleType="centerCrop" />
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/ui_10_dp">
+        <TextView
+            android:id="@+id/txtCartName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif-medium"
+            android:singleLine="true"
+            android:text="@string/empty_value"
+            android:textColor="@color/ink"
+            android:textSize="@dimen/text_small"
+            tools:text="Urban Runner Sneakers" />
+        <TextView
+            android:id="@+id/txtCartPrice"
+            style="@style/Text.Nexa.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ui_2_dp"
+            android:text="@string/empty_value"
+            tools:text="Rs 8,000" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ui_5_dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/btnCartMinus"
+                android:layout_width="@dimen/ui_34_dp"
+                android:layout_height="@dimen/ui_32_dp"
+                android:background="@drawable/bg_button_secondary"
+                android:padding="0dp"
+                android:text="@string/cart_qty_minus"
+                android:textAllCaps="false"
+                android:textColor="@color/primary"
+                android:textSize="@dimen/ui_16_sp" />
+            <TextView
+                android:id="@+id/txtCartQty"
+                android:layout_width="@dimen/ui_32_dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/empty_value"
+                android:textColor="@color/ink"
+                android:textSize="@dimen/text_small"
+                tools:text="1" />
+            <Button
+                android:id="@+id/btnCartPlus"
+                android:layout_width="@dimen/ui_34_dp"
+                android:layout_height="@dimen/ui_32_dp"
+                android:background="@drawable/bg_button_primary"
+                android:padding="0dp"
+                android:text="@string/cart_qty_plus"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/ui_16_sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

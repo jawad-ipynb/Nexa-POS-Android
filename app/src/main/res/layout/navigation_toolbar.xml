@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navToolbar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/primary"
+    android:orientation="vertical"
+    tools:context="com.nexapos.app.DashboardActivity">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/toolbar_height">
+        <ImageButton
+            android:id="@+id/navMenuButton"
+            android:layout_width="@dimen/ui_48_dp"
+            android:layout_height="@dimen/ui_48_dp"
+            android:layout_gravity="start|center_vertical"
+            android:layout_marginStart="@dimen/spacing_small"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/nav_open"
+            android:src="@drawable/ic_menu" />
+        <TextView
+            android:id="@+id/navToolbarTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="sans-serif-medium"
+            android:maxLines="1"
+            android:text="@string/tab_dashboard"
+            android:textColor="@color/white"
+            android:textSize="@dimen/ui_17_sp" />
+        <FrameLayout
+            android:layout_width="@dimen/ui_48_dp"
+            android:layout_height="@dimen/ui_48_dp"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="@dimen/spacing_small">
+            <ImageButton
+                android:id="@+id/navBellButton"
+                android:layout_width="@dimen/ui_48_dp"
+                android:layout_height="@dimen/ui_48_dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/nav_notifications"
+                android:src="@drawable/ic_bell" />
+            <TextView
+                android:id="@+id/navBellBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="@dimen/ui_6_dp"
+                android:layout_marginEnd="@dimen/ui_6_dp"
+                android:background="@drawable/bg_badge"
+                android:gravity="center"
+                android:minWidth="@dimen/ui_16_dp"
+                android:minHeight="@dimen/ui_16_dp"
+                android:paddingStart="@dimen/ui_4_dp"
+                android:paddingEnd="@dimen/ui_4_dp"
+                android:textColor="@color/primary"
+                android:textSize="@dimen/ui_10_sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+        </FrameLayout>
+    </FrameLayout>
+</LinearLayout>
